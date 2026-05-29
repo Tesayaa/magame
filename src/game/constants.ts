@@ -1,0 +1,13 @@
+export const WORLD_WIDTH = 420
+export const WORLD_HEIGHT = 640
+export const GROUND_HEIGHT = 76
+export const BIRD_X = 118
+export const BIRD_RADIUS = 17
+export const GRAVITY = 1450
+export const FLAP_VELOCITY = -430
+export const PIPE_WIDTH = 68
+export const PIPE_GAP = 158
+export const PIPE_SPEED = 168
+export const PIPE_INTERVAL = 1.35
+export const MAX_DELTA_TIME = 0.032
+export const STORAGE_KEY = 'magame-flappy-best-score'

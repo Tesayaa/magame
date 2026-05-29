@@ -1,8 +1,4 @@
-import {
-  DEFAULT_COUNTER,
-  formatCounterLabel,
-  incrementCounter,
-} from './counter-model.ts'
+import { DEFAULT_COUNTER, formatCounterLabel, incrementCounter } from './counter-model.ts'
 
 export function setupCounter(element: HTMLButtonElement) {
   let counter = DEFAULT_COUNTER

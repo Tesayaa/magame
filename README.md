@@ -39,6 +39,7 @@ npm run dev
 - `npm run dev` starts the local development server
 - `npm run build` creates a production build
 - `npm test` runs unit tests
+- `npm run format:check` checks code formatting
 
 ## Project Status
 

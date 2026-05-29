@@ -1,10 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import {
-  DEFAULT_COUNTER,
-  formatCounterLabel,
-  incrementCounter,
-} from './counter-model.ts'
+import { DEFAULT_COUNTER, formatCounterLabel, incrementCounter } from './counter-model.ts'
 
 describe('counter-model', () => {
   it('starts from the default counter value', () => {

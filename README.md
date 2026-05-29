@@ -1,17 +1,19 @@
-# Magame
+# Flappy Bird
 
-Magame is a small frontend training project built with Vite and TypeScript. The current version contains a simple interactive counter screen and serves as a base for practicing clean Git workflow, testing, and formatting.
+Flappy Bird is a browser arcade game built with TypeScript, Vite, and HTML5 Canvas. The player controls a bird, flies through moving pipes, earns points, and keeps a best score in `localStorage`.
 
 ## UI Preview
 
-![Magame UI preview](./docs/ui-preview.svg)
+![Flappy Bird UI preview](./docs/ui-preview.svg)
 
 ## Tech Stack
 
 - Vite
 - TypeScript
+- HTML5 Canvas
 - HTML
 - CSS
+- Vitest
 
 ## Getting Started
 
@@ -43,9 +45,9 @@ npm run dev
 
 ## Project Status
 
-The project is in active educational development and is being expanded branch by branch.
+The project is ready for local review and academic Git workflow preparation.
 
 ## Notes
 
 - The repository keeps build artifacts out of version control through `.gitignore`.
-- Unit tests currently cover the core counter helper logic in a deterministic way.
+- Unit tests cover collision detection, pipe generation, scoring, and game-state updates.

@@ -1,0 +1,20 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#F5EFE4"/>
+  <rect x="120" y="48" width="960" height="624" rx="32" fill="#FFFDF8" stroke="#D8CFC2" stroke-width="4"/>
+  <rect x="120" y="48" width="960" height="88" rx="32" fill="#E9DED0"/>
+  <circle cx="176" cy="92" r="12" fill="#D27D5E"/>
+  <circle cx="216" cy="92" r="12" fill="#D8B14A"/>
+  <circle cx="256" cy="92" r="12" fill="#6D9B77"/>
+  <rect x="336" y="78" width="528" height="28" rx="14" fill="#FFF7EA"/>
+  <rect x="420" y="186" width="360" height="120" rx="28" fill="#1F3A5F"/>
+  <text x="600" y="242" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#FFF8EE">Magame</text>
+  <text x="600" y="284" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#D6E1F2">Interactive counter starter</text>
+  <rect x="470" y="350" width="260" height="72" rx="20" fill="#F06C4E"/>
+  <text x="600" y="395" text-anchor="middle" font-family="Consolas, monospace" font-size="28" font-weight="700" fill="#FFF9F2">Count is 0</text>
+  <rect x="220" y="488" width="340" height="120" rx="24" fill="#FFF6E8" stroke="#E0D3C0" stroke-width="3"/>
+  <text x="258" y="536" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#17263C">Documentation</text>
+  <text x="258" y="576" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#5E6573">Project setup, scripts, and workflow notes.</text>
+  <rect x="640" y="488" width="340" height="120" rx="24" fill="#FFF6E8" stroke="#E0D3C0" stroke-width="3"/>
+  <text x="678" y="536" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#17263C">Community</text>
+  <text x="678" y="576" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#5E6573">Links to Vite, TypeScript, and GitHub resources.</text>
+</svg>

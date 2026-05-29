@@ -38,6 +38,7 @@ npm run dev
 
 - `npm run dev` starts the local development server
 - `npm run build` creates a production build
+- `npm test` runs unit tests
 
 ## Project Status
 
@@ -46,4 +47,4 @@ The project is in active educational development and is being expanded branch by
 ## Notes
 
 - The repository keeps build artifacts out of version control through `.gitignore`.
-- Unit tests and the `npm test` command will be added in a dedicated testing branch.
+- Unit tests currently cover the core counter helper logic in a deterministic way.

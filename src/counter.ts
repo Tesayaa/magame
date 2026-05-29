@@ -1,9 +1,15 @@
+import {
+  DEFAULT_COUNTER,
+  formatCounterLabel,
+  incrementCounter,
+} from './counter-model.ts'
+
 export function setupCounter(element: HTMLButtonElement) {
-  let counter = 0
+  let counter = DEFAULT_COUNTER
   const setCounter = (count: number) => {
     counter = count
-    element.innerHTML = `Count is ${counter}`
+    element.innerHTML = formatCounterLabel(counter)
   }
-  element.addEventListener('click', () => setCounter(counter + 1))
-  setCounter(0)
+  element.addEventListener('click', () => setCounter(incrementCounter(counter)))
+  setCounter(DEFAULT_COUNTER)
 }
